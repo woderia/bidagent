@@ -1,16 +1,41 @@
-# Compiled class file
+# ===========================
+# macOS
+# ===========================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ===========================
+# IDE / Editor
+# ===========================
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Claude Code
+.claude/
+
+# ===========================
+# Java / Maven
+# ===========================
 *.class
-
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
 *.jar
 *.war
 *.nar
@@ -19,6 +44,86 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle (in case)
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# ===========================
+# Logs
+# ===========================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 hs_err_pid*
 replay_pid*
+
+# ===========================
+# Node.js / Frontend
+# ===========================
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.tsbuildinfo
+.npm
+.eslintcache
+.cache/
+.parcel-cache/
+.vite/
+
+# Auto-generated type files
+src/auto-imports.d.ts
+src/components.d.ts
+
+# ===========================
+# Environment / Config
+# ===========================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+application-local.yml
+application-local.properties
+config.local.*
+
+# ===========================
+# Uploads / Runtime data
+# ===========================
+uploads/
+upload/
+files/
+data/
+tmp/
+temp/
+
+# ===========================
+# Package Files (archives)
+# ===========================
+*.7z
+*.dmg
+*.iso
+*.gz
+
+# ===========================
+# Other
+# ===========================
+*.ctxt
+.mtj.tmp/
